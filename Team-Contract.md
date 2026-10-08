@@ -1,5 +1,4 @@
-# Team Contract SH23
-
+Team Contract SH23
 How will the team communicate?
 • Communication should be done through teams
 • Can message at anytime with expectation of a response in a day or
@@ -43,10 +42,3 @@ the issue is
 resolve with everyone in the team looking at it together rather than it
 falling on one person.
 Signed By
-Alexander Duncan
-Charles Tse
-Morgan Mkambula
-Yu Tian Ong
-David Ighedosa
-Kajsa Berglof Morales
-Kailin Lo
