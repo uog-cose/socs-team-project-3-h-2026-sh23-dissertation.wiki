@@ -2,7 +2,7 @@
 
 How will the team communicate?
 
-* *Communication should be done through teams
+* Communication should be done through teams
 * *Can message at anytime with expectation of a response in a day or two
 * *Team have agreed that giving transparent constructive feedback is okay and should be encouraged. This can either be through the teams chat, in person or messaging privately
 
