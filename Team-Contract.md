@@ -44,4 +44,4 @@ Signed By
 * []Yu Tian Ong
 * []David Ighedosa
 * []Kajsa Berglof Morales
-* []Kailin Lo
+* [12/10] Kailin Lo
