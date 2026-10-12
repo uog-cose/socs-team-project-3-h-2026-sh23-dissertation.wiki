@@ -41,7 +41,7 @@ Signed By
 * []Alexander Duncan
 * []Charles Tse
 * []Morgan Mkambula
-* []Yu Tian Ong
+* [12/10]Yu Tian Ong
 * []David Ighedosa
 * []Kajsa Berglof Morales
 * [12/10] Kailin Lo
