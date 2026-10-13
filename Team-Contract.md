@@ -39,7 +39,7 @@ How will each team member be accountable during the project?
 
 Signed By
 * [13/10]Alexander Duncan
-* []Charles Tse
+* [13/10]Charles Tse
 * []Morgan Mkambula
 * [12/10]Yu Tian Ong
 * []David Ighedosa
