@@ -42,6 +42,6 @@ Signed By
 * [13/10]Charles Tse
 * []Morgan Mkambula
 * [12/10]Yu Tian Ong
-* []David Ighedosa
+* [14/10]David Ighedosa
 * [14/10]Kajsa Berglof Morales
 * [12/10] Kailin Lo
