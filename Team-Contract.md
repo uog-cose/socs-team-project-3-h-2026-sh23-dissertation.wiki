@@ -43,5 +43,5 @@ Signed By
 * []Morgan Mkambula
 * [12/10]Yu Tian Ong
 * []David Ighedosa
-* []Kajsa Berglof Morales
+* [14/10]Kajsa Berglof Morales
 * [12/10] Kailin Lo
