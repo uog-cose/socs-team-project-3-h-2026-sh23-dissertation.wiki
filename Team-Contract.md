@@ -36,6 +36,10 @@ How will each team member be accountable during the project?
 * If there is a wider issue the team should hold a joint responsibility to resolve with everyone in the team looking at it together rather than it falling on one person.
 
 ***
+Penalties 
+* Failure to complete assigned tasks by the agreed-upon deadline will result in a reduction in delta points.
+* Failure to attend scheduled meetings without prior notice will result in a reduction in delta points.
+***
 
 Signed By
 * [13/10]Alexander Duncan
