@@ -37,7 +37,7 @@ How will each team member be accountable during the project?
 
 ***
 Penalties 
-* Failure to complete assigned tasks by the agreed-upon deadline will result in a reduction in delta points.
+* Failure to complete assigned tasks without a proper reason/improper notice by the agreed-upon deadline will result in a reduction in delta points.
 * Failure to attend scheduled meetings without prior notice will result in a reduction in delta points.
 ***
 
