@@ -8,3 +8,8 @@
 * Morgan Mkambula - 3071066M@student.gla.ac.uk
 * David Ighedosa - 2960433I@student.gla.ac.uk
 * Yu Tian Ong - 2997443O@student.gla.ac.uk
+
+
+Retro 1:
+
+Action: Protection of the main branch (ruleset)
